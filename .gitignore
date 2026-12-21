@@ -1,0 +1,22 @@
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+config/local.php
+*.log
+*.bak
+*.dump
+*.sql.gz
+*.zip
+# Les scripts SQL versionnés ne contiennent pas de données réelles
+*.sql
+!database.sql
+!requetes_metier.sql
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+!demo.sql
+config/local.php
