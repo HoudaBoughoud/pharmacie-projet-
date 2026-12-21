@@ -1,0 +1,337 @@
+
+/* =========================================
+   PHARMACIE HOSPITALIERE
+   DESIGN : BLEU MARINE - BLEU CLAIR - GRIS - BLANC
+========================================= */
+
+/* Couleurs générales */
+:root {
+    --bleu-marine: #123b63;
+    --bleu-fonce: #0d2d4b;
+    --bleu-clair: #dceaf5;
+    --bleu-moyen: #4c91bd;
+    --bleu-action: #176b87;
+    --gris-fond: #f3f6fa;
+    --gris-clair: #e5ebf1;
+    --gris-texte: #526273;
+    --blanc: #ffffff;
+}
+
+/* =========================================
+   STYLE GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--gris-fond);
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* =========================================
+   CONTENEURS
+========================================= */
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: var(--blanc);
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(18, 59, 99, 0.06);
+}
+
+/* =========================================
+   TITRES
+========================================= */
+
+h1 {
+    color: var(--bleu-marine);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: var(--bleu-action);
+    font-size: 21px;
+    margin: 25px 0 15px;
+}
+
+h3 {
+    color: var(--bleu-marine);
+    font-size: 17px;
+    margin: 18px 0 12px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   SEPARATEURS
+========================================= */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--gris-clair);
+    margin: 25px 0;
+}
+
+/* =========================================
+   FORMULAIRES
+========================================= */
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #d5dee8;
+    border-radius: 7px;
+    background-color: var(--blanc);
+    color: #263445;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--bleu-moyen);
+    box-shadow: 0 0 0 3px rgba(76, 145, 189, 0.15);
+}
+
+/* =========================================
+   BOUTONS
+========================================= */
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    background-color: var(--bleu-action);
+    color: var(--blanc);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background-color: var(--bleu-marine);
+}
+
+/* =========================================
+   TABLEAUX
+========================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background-color: var(--blanc);
+}
+
+th {
+    background-color: var(--bleu-clair);
+    color: var(--bleu-marine);
+    padding: 13px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 1px solid #cbd9e5;
+}
+
+td {
+    padding: 11px;
+    border-bottom: 1px solid var(--gris-clair);
+    vertical-align: middle;
+}
+
+tr:hover td {
+    background-color: #f5f9fc;
+}
+
+/* =========================================
+   LIENS
+========================================= */
+
+a {
+    color: var(--bleu-action);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--bleu-marine);
+    text-decoration: underline;
+}
+
+/* =========================================
+   MESSAGES
+========================================= */
+
+.message-success {
+    color: #16804a;
+    background-color: #e8f7ef;
+    padding: 12px;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+
+.message-error {
+    color: #b42318;
+    background-color: #fef0ee;
+    padding: 12px;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+
+/* =========================================
+   BARRE LATERALE
+========================================= */
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    min-height: 100vh;
+    background-color: var(--bleu-marine);
+    color: var(--blanc);
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px 12px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+/* En-tête de la barre latérale */
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 28px;
+    padding: 8px 0 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.sidebar-header h2 {
+    color: var(--blanc);
+    font-size: 20px;
+    margin: 0 0 5px;
+}
+
+.sidebar-header p {
+    color: #c8d9e8;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Navigation */
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sidebar-nav a {
+    display: block;
+    color: var(--blanc);
+    font-size: 13px;
+    padding: 10px 11px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: normal;
+    line-height: 1.5;
+    transition: background 0.2s, color 0.2s;
+}
+
+.sidebar-nav a:hover {
+    background-color: var(--bleu-moyen);
+    color: var(--blanc);
+    text-decoration: none;
+}
+
+/* Lien de déconnexion */
+
+.sidebar-nav .logout-link {
+    display: block;
+    margin-top: 18px;
+    padding: 10px 11px;
+    background-color: var(--bleu-clair);
+    color: var(--bleu-marine);
+    border-radius: 7px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.sidebar-nav .logout-link:hover {
+    background-color: var(--blanc);
+    color: var(--bleu-marine);
+}
+
+/* =========================================
+   ADAPTATION MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        overflow: visible;
+    }
+
+    .sidebar-header {
+        margin-bottom: 15px;
+    }
+
+    .sidebar-nav {
+        gap: 4px;
+    }
+
+    .container {
+        width: 96%;
+        margin: 15px auto;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
+
+.page-admin { margin-left: 250px; padding: 30px; }
+.bloc-admin { background: white; padding: 20px; margin: 20px 0; border-radius: 12px; }
+.bloc-admin label, .filtres-catalogue label { display: inline-flex; flex-direction: column; gap: 6px; margin: 6px 12px 12px 0; }
+.table-scroll { overflow-x: auto; }
+.inline-form { display: inline-block; margin: 0; }
+.filtres-catalogue { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; margin: 15px 0; }
+.sidebar-nav .logout-link { width: 100%; border: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid #176b87; outline-offset: 2px; }
+@media (max-width: 768px) { .page-admin { margin-left: 0; padding: 15px; } }
+
+.menu-toggle { margin: 8px 0; padding: 8px 14px; cursor: pointer; }
+.menu-toggle[hidden] { display: none; }

@@ -1,0 +1,11 @@
+name: Vérification du code
+on: [push, pull_request]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier PHP
+        run: find . -name '*.php' -print0 | xargs -0 -n 1 php -l
+      - name: Vérifier JavaScript
+        run: node --check assets/js/script.js
