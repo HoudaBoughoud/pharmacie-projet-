@@ -1,4 +1,4 @@
-# Configuration locale et secrets
+# Configuration locale
 .env
 .env.*
 !.env.example
@@ -11,15 +11,13 @@ config/local.php
 *.sql.gz
 *.zip
 
-# Scripts SQL
+# SQL
 *.sql
 !database.sql
 !requetes_metier.sql
-
-# Exclure les données de démonstration en attendant vérification
 demo.sql
 
-# Éditeurs et système
+# Éditeurs
 .vscode/
 .idea/
 .DS_Store
